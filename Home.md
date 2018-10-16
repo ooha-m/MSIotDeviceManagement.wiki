@@ -79,7 +79,7 @@ The Rationale behind this IOT Solution for Whitegoods is to:
 Below Diagram explains the Core architecture for White Goods solution
 
 <p align="center">
-  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/A1.png">
+  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/corearchitecture.png">
 </p>
 
 Core Architecture components:
@@ -124,7 +124,7 @@ Basic solution will have all core components, in addition this solution also con
 The below diagram depicts the dataflow between azure components:
 
 <p align="center">
-  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/D1.png">
+  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/basic.png">
 </p>
 
 Basic Architecture comprises of following components:
@@ -543,3 +543,4 @@ For Running Blink Application and verifying the Device Management Web applicatio
 ## 7. Administrator Guide for the Solution
 
 To configure and validate the Standard and Premium Solution, please refer the **[Administrator Guide Documentation](https://raw.githubusercontent.com/ooha-m/MSIotDeviceManagement/master/Documentation/AdminGuide.md)**.
+
