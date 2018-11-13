@@ -407,7 +407,7 @@ Prices are calculated by Considering Location as East US and Pricing Model as **
 
 This Solution provides (Core + Monitoring +Hardening) features such as application Insights, OMS Log Analytics, High Availability, Security & Disaster recovery. The details on components used in this solution is listed in Section: 
 
-* The Estimated Monthly Azure cost is: **$364.90**
+* The Estimated Monthly Azure cost is: **$191.41**
 
 'Note: Refer below table for the optional component list & Features.'
 
@@ -417,16 +417,16 @@ Prices are calculated by Location as East US and Pricing Model as **“PAYG”**
 
 | **Resource Name**           | **Size**           | **Azure Cost/month**                                                                                                                              
 | -------------              | -------------       | --------------------                                                                                                                                
-| **App Service Plan**       | Standard Tier; S1: 2 (Core(s), 1.75 GB RAM, 50 GB Storage) x 730 Hours; Windows OS    | $146.00  
+| **App Service Plan**       | Basic Tier; B1 1 Core(s), 1.75 GB RAM, 10 GB Storage         | $54.75  
 | **Cosmos DB**   | Standard, throughput 400 RU/s (Request Units per second) 4x100 Rus(Throughput)- $23.36 10 GB storage – $2.50   | $25.86
 | **IoT HUB**        | Standard Tier: S1, Unlimited devices, 1 Unit-$25.00/per month 400,000 messages/day          | $25.00    
 | **Log Analytics**      | First 5GB of data storage is free. Per GB(Standalone) Region East US. After finishing 5GB, $2.30 per GB.     | $2.30   
 | **Azure Automation Account**        | 2*Capability: Process Automation 500 minutes of process automation and 744 hours of watchers are free each month.    | $0.00   
 | **Notification Hub**       | 2*Free                          | $0.00 
-| **Application Insight**       | 2 * Basic, 1GB * $2.30 Region: East US first 5GB free per month       | $4.60 
-| **Stream Analytics**   | 2 * Standard Streaming Unit, 1 unit(s) 1 * $80.30 Region: East US         | $160.60  
+| **Application Insight**       | 2 * Basic, 1GB * $2.30 Region: East US first 5GB free per month       | $2.30 
+| **Stream Analytics**   | 2 * Standard Streaming Unit, 1 unit(s) 1 * $80.30 Region: East US         | $80.30  
 | **Traffic Manager**     | DNS Query $0.54 + Azure Endpoint $0.36     | $0.90
-|                     | **Estimated monthly cost**          | **$364.90**
+|                     | **Estimated monthly cost**          | **$191.41**
 
 **Note: When we redeploy the solution, there will not be any extra cost, since primary region is already paid.** 
 
@@ -434,7 +434,7 @@ Prices are calculated by Location as East US and Pricing Model as **“PAYG”**
 
 This solution also provides (Core + Monitoring +Hardening), the difference between Standard & Premium solution is under Premium - Both the regions can be deployed at same time, and however this is not possible under standard solution. The details on components used in this solution is listed in Section: 
 
-* The Estimated Monthly Azure cost is: **$364.90**
+* The Estimated Monthly Azure cost is: **$328.76**
 
 **Pricing Model for Premium Solution:**
 
@@ -442,7 +442,7 @@ Prices are calculated by Considering Location as East US and Pricing Model as **
 
 | **Resource Name**            	| **Size**                                                                                                              	| **Azure Cost/Month** 	|
 |--------------------------	|-------------------------------------------------------------------------------------------------------------------	|------------------	|
-| App Service Plan         	| Standard Tier; S1: 2 (Core(s), 1.75 GB RAM, 50 GB Storage) x 730 Hours; Windows OS                                	| $146.00          	|
+| App Service Plan         	| Standard Tier; S1: 2 (Core(s), 1.75 GB RAM, 50 GB Storage) x 730 Hours; Windows OS                                	| $109.50          	|
 | Cosmos DB                	| Standard, throughput 400 RU/s (Request Units per second) 4x100 Rus(Throughput)- $23.36 10 GB storage – $2.50      	| $25.86           	|
 | IoT-Hub                  	| S1, Unlimited devices, 1 Unit-$25.00/per month 400,000 messages/day                                               	| $25.00           	|
 | Log Analytics            	| First 5GB of data storage is free. Per GB(Standalone). After finishing 5GB, $2.30 per GB.                         	| $2.30            	|
@@ -451,7 +451,7 @@ Prices are calculated by Considering Location as East US and Pricing Model as **
 | Application Insight      	| 2 * Basic, 1GB * $2.30 First 5GB free per month                                                                   	| $4.60            	|
 | Stream Analytics         	| 2 * Standard Streaming Unit, 1 unit(s) 1 * $80.30                                                                 	| $160.60          	|
 | Traffic Manager          	| DNS Query $0.54 + Azure Endpoint $0.36                                                                            	| $0.90            	|
-|                          	| **Estimated monthly cost**                                                                                            	| **$364.90**          	|
+|                          	| **Estimated monthly cost**                                                                                            	| **$328.76**          	|
 
 
 ### 3.2 Cost Comparison: 
