@@ -213,9 +213,13 @@ This type of solution reduces downtime of solution when region is down. In this 
 
 ### 2.4 Conventional Data Work Flow 
 
-<p align="center">
-  <img src="https://github.com/sysgain/whitegoods/raw/master/Images/D2.png">
-</p>
+1. Connect **MT3620 Device (Azure Sphere)** to your Laptop (Install the Pre-Requisites).
+
+2. Build and Deploy the **Blink App** (Using Visual Studio) and run it.
+
+3. The **MT3620 Device (Azure Sphere)** added to your IoT Hub and the IoT Hub's Device Twin gets updated.
+
+4. You will be able to see the newly added **Device** in the **Device Management Portal Application**.
 
 ### 2.5 Azure Components Functionality
 
