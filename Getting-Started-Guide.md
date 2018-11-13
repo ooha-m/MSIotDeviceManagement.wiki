@@ -491,21 +491,21 @@ The below Table explains the $ impact for the solutions by resources.
 
 | Resource Name            	| Basic  	| Standard 	| Premium 	|
 |--------------------------	|--------	|----------	|---------	|
-| App Service Plan         	| $54.75 	| $146.00  	| $146.00 	|
+| App Service Plan         	| $54.75 	| $54.75  	| $109.50 	|
 | Cosmos DB                	| $25.86 	| $25.86   	| $25.86  	|
-| Stream Analytics         	| $80.30 	| $160.60  	| $160.60 	|
+| Stream Analytics         	| $80.30 	| $80.30  	| $160.60 	|
 | IoT-Hub                  	| $25.00 	| $25.00   	| $25.00  	|
-| Application Insights     	| $2.30  	| $2.30    	| $2.30   	|
+| Application Insights     	| $2.30  	| $2.30    	| $4.60   	|
 | Log Analytics            	| $2.30  	| $2.30    	| $2.30   	|
 | Notification Hub         	| $0.00  	| $0.00    	| $0.00   	|
 | Azure Automation Account 	| $0.00  	| $0.00    	| $0.00   	|
-| Traffic Manager          	| $0.00  	| $0.54    	| $0.54   	|     
+| Traffic Manager          	| $0.00  	| $0.90    	| $0.90   	|     
 
 #### 3.2.3. Estimated Monthly Cost for each Solution:
 
 | Resource Name          	| Basic   	| Standard 	| Premium 	|
 |------------------------	|---------	|----------	|---------	|
-| Estimated monthly cost 	| $190.51 	| $364.90  	| $364.90 	|
+| Estimated monthly cost 	| $190.51 	| $191.41  	| $328.76 	|
 
 ## 4. What are paired regions? 
 
